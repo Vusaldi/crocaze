@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Məxfi və yerli fayllar (GitHub-a yüklənməməlidir)
+.env
+scores.json
